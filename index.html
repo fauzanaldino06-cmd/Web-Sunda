@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diajar Basa Sunda</title>
+    <link rel="icon" type="image/x-icon" href="img/logo 3.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Diajar Basa Sunda</h1>
+    <nav>
+        <a href="beranda.html">profil</a>
+        <a href="kelas 10.html">Kelas 10</a>
+        <a href="kelas 11.html">Kelas 11</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Wilujeng Sumping</h2>
+    <p>Media Pembelajaran Basa Sunda</p>
+</section>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Alat Musik Tradisional — Angklung</h3>
+        <img src="img/angklung.png" id="angklung" alt="Angklung">
+        <button onclick="toggleAngklung()" id="btnAngklung">▶ Mainkan Angklung</button>
+        <audio id="suaraAngklung" controls>
+         <source src="audio/angklung.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+</div>
+
+<script src="animasi.js"></script>
+</body>
+</html>

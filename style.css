@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f3f4;
+}
+
+header {
+    background: white;
+    padding: 20px 40px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 { color: #1a73e8; }
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #5f6368;
+}
+
+.hero {
+    background: linear-gradient(120deg, #1a73e8, #34a853);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.gallery-item p {
+    margin: 8px 0 0 0;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.item-description {
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.item-description h4 {
+    margin: 0 0 8px 0;
+    color: #1a73e8;
+    font-size: 1.1rem;
+}
+
+.item-description p {
+    margin: 8px 0;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.item-description a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.item-description a:hover {
+    text-decoration: underline;
+}
+
+.video-item {
+    position: relative;
+}
+
+.video-item a { display: block; position: relative; }
+
+.play-overlay {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 48px;
+    color: rgba(255,255,255,0.9);
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    pointer-events: none;
+}
+
+#angklung {
+    width: 150px;
+    display: block;
+    margin: auto;
+    transition: transform 0.2s;
+}
+
+button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #1a73e8;
+    color: white;
+    cursor: pointer;
+}

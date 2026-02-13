@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas 11</title>
+    <link rel="icon" type="image/x-icon" href="img/logo 3.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .item-description {
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .item-description:hover {
+            background: #e8f0f8 !important;
+        }
+
+        .video-container {
+            width: 100%;
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 8px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90vh;
+        }
+
+        .modal-content img {
+            width: 100%;
+            height: auto;
+            max-height: 85vh;
+            object-fit: contain;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tugas Basa Sunda - Kelas 11</h1>
+    <nav>
+        <a href="index.html">Utama</a>
+        <a href="beranda.html">profil</a>
+        <a href="kelas 10.html">Kelas 10</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Galeri Tugas Siswa</h3>
+        <div class="gallery">
+            <div class="gallery-item video-item">
+                <div class="video-container">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/-pr5bOurWJI" title="Tugas Video Siswa 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <div class="item-description">
+                    <h4>Tugas Video Siswa 1</h4>
+                    <p>Video drama sunda</p>
+                </div>
+            </div>
+
+            <div class="gallery-item video-item">
+                <div class="video-container">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/EfP3eFkSCQw" title="Tugas Video Siswa 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <div class="item-description">
+                    <h4>Tugas Video Siswa 2</h4>
+                    <p>Video drama sunda</p>
+                    <p><a href="Neangan Jodo.docx" download>📄 Unduh Dokumen Tugas (doc)</a></p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/daeng.jpeg" alt="Tugas biografi Daeng Kanduruan Ardiwinat" onclick="openModalImg(event)">
+                <div class="item-description" onclick="openModal(this)">
+                    <h4>Biografi Daeng Kanduruan Ardiwinata</h4>
+                    <p>Tokoh penting dalam sejarah gerakan Basa Sunda dan pendidikan di Jawa Barat. Kontribusinya sangat besar dalam preservasi bahasa dan budaya Sunda.</p>
+                </div>
+                
+                <div class="modal" onclick="closeModal(event)">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <img src="img/daeng.jpeg" alt="Tugas biografi Daeng Kanduruan Ardiwinat">
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/Beige Vintage Newspaper Birthday Party Poster.png" alt="Tugas biografi Ibrahim Adjie" onclick="openModalImg(event)">
+                <div class="item-description" onclick="openModal(this)">
+                    <h4>Biografi Ibrahim Adjie</h4>
+                    <p>Pahlawan nasional yang berperan penting dalam perjuangan kemerdekaan Indonesia. Beliau adalah tokoh inspiratif dalam sejarah Bandung dan Jawa Barat.</p>
+                </div>
+                <div class="modal" onclick="closeModal(event)">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <img src="img/Beige Vintage Newspaper Birthday Party Poster.png" alt="Tugas biografi Ibrahim Adjie">
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/warta.jpeg" alt="tugas warta" onclick="openModalImg(event)">
+                <div class="item-description" onclick="openModal(this)">
+                    <h4>Tugas Warta (Berita) 1</h4>
+                    <p>analisis video warta .</p>
+                </div>
+                <div class="modal" onclick="closeModal(event)">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <img src="img/warta.jpeg" alt="tugas warta">
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/warta2.jpeg" alt="tugas warta" onclick="openModalImg(event)">
+                <div class="item-description" onclick="openModal(this)">
+                    <h4>Tugas Warta (Berita) 2</h4>
+                    <p>Menulis berita dalam Bahasa Sunda dengan gaya penulisan jurnalistik yang baik dan mengikuti kaidah-kaidah bahasa yang benar.</p>
+                </div>
+                <div class="modal" onclick="closeModal(event)">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <img src="img/warta2.jpeg" alt="tugas warta">
+                    </div>
+                </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal(element) {
+        const modal = element.nextElementSibling;
+        modal.classList.add('show');
+    }
+
+    function openModalImg(event) {
+        const img = event.target;
+        const parent = img.closest('.gallery-item');
+        const modal = parent.querySelector('.modal');
+        modal.classList.add('show');
+    }
+
+    function closeModal(event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.classList.remove('show');
+        }
+        const closeBtn = event.target.querySelector('.close');
+        if (closeBtn && closeBtn.contains(event.target)) {
+            event.target.closest('.modal').classList.remove('show');
+        }
+    }
+
+    // Close modal when clicking the X button
+    document.querySelectorAll('.close').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            this.closest('.modal').classList.remove('show');
+        });
+    });
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            document.querySelectorAll('.modal.show').forEach(modal => {
+                modal.classList.remove('show');
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
